@@ -24,7 +24,7 @@
 
 | | |
 |---|---|
-| **Full stack TypeScript** | NestJS and Express APIs on PostgreSQL or MariaDB with Prisma; React with Vite and Tailwind; JWT, queues and cron jobs. Systems serving **2,000+ daily users**. |
+| **Full stack TypeScript** | NestJS and Express APIs on PostgreSQL or MariaDB with Prisma; React with Vite and Tailwind; JWT, queues and cron jobs. Systems serving **2,000+ users**. |
 | **Infrastructure and networking** | Linux servers, virtualization, networking and backups. CCNA 1 to 4. |
 | **Data** | PostgreSQL and MariaDB: dedicated databases per system, major version upgrades with written reports and backups. |
 | **Automation and AI** | Node scripts and task automation for operations; AI applied to development. |
@@ -178,7 +178,7 @@ Almost everything is institutional code in private repositories, so each system 
 
 **Construyo sistemas web completos y me encargo de la infraestructura donde corren.** Ingeniero en Sistemas Computacionales en la Dirección de Tecnologías de la **Universidad de la Salud** (CDMX).
 
-- **Full stack TypeScript:** APIs NestJS y Express sobre PostgreSQL o MariaDB con Prisma; React con Vite y Tailwind; JWT, colas y crons. Sistemas con **más de 2 000 usuarios diarios** (SIGU, NEXUS v2, campos clínicos, reactivos, cursos de inglés, un asistente virtual con voz y un juego en vivo).
+- **Full stack TypeScript:** APIs NestJS y Express sobre PostgreSQL o MariaDB con Prisma; React con Vite y Tailwind; JWT, colas y crons. Sistemas con **más de 2 000 usuarios** (SIGU, NEXUS v2, campos clínicos, reactivos, cursos de inglés, un asistente virtual con voz y un juego en vivo).
 - **Infraestructura y redes:** servidores Linux, virtualización, redes y respaldos. CCNA 1 a 4.
 - **Plataformas:** Moodle, Canvas, Koha, DSpace, WordPress y Odoo.
 - **Datos:** PostgreSQL y MariaDB, una base dedicada por sistema y actualizaciones mayores con informe.
