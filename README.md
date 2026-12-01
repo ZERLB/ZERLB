@@ -196,6 +196,6 @@ Almost everything is institutional code in private repositories, so each system 
 
 **Got a project, a consulting gig or a job opening?** Write me: [luisrosasgom@gmail.com](mailto:luisrosasgom@gmail.com) · [Full portfolio](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/?lang=en)
 
-<sub>Hand-made · own SVGs · no flaky stats services · updated October 2026</sub>
+<sub>Hand-made · own SVGs · no flaky stats services</sub>
 
 </div>
