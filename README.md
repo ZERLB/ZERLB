@@ -26,7 +26,7 @@
 |---|---|
 | **Full stack TypeScript** | NestJS and Express APIs on PostgreSQL or MariaDB with Prisma; React with Vite and Tailwind; JWT, queues and cron jobs. Systems serving **2,000+ users**. |
 | **Infrastructure and networking** | Linux servers, virtualization, networking and backups. CCNA 1 to 4. |
-| **Data** | PostgreSQL and MariaDB: dedicated databases per system, major version upgrades with written reports and backups. |
+| **Data** | PostgreSQL and MariaDB: data modeling, major version upgrades and backups. |
 | **Automation and AI** | Node scripts and task automation for operations; AI applied to development. |
 | **Game development** | Godot 4 and GDScript: an open-world game set in Mexico with a PlayStation 1 look, shaders and level design. |
 | **Programmatic video** | Videos built from code with HyperFrames and FFmpeg: captions, edits and short clips. |
@@ -125,7 +125,7 @@ Almost everything is institutional code in private repositories, so each system 
     </td>
     <td width="50%" valign="top">
       <h3>UNISA virtual assistant · AI with voice</h3>
-      <p>Institutional conversational assistant with Google sign-in, its own Node API and a text-to-speech service; it looks up the university systems to answer the community.</p>
+      <p>Institutional conversational assistant with Google sign-in and voice answers, built to help the university community.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
         <img src="https://img.shields.io/badge/LLM_API-D97757?style=flat-square" alt="LLM API">
@@ -137,7 +137,7 @@ Almost everything is institutional code in private repositories, so each system 
   <tr>
     <td width="50%" valign="top">
       <h3>DTE suite · 7 web tools</h3>
-      <p>Internal tools of the Technology Directorate: student insurance, SGABS (warehouse and procurement), help desk, Campus Tickets, AV equipment loans, equipment loans and QR-based technical support. Separate production and test environments.</p>
+      <p>Internal tools of the Technology Directorate: student insurance, SGABS (warehouse and procurement), help desk, Campus Tickets, AV equipment loans, equipment loans and QR-based technical support.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
         <img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache">
@@ -181,7 +181,7 @@ Almost everything is institutional code in private repositories, so each system 
 - **Full stack TypeScript:** APIs NestJS y Express sobre PostgreSQL o MariaDB con Prisma; React con Vite y Tailwind; JWT, colas y crons. Sistemas con **más de 2 000 usuarios** (SIGU, NEXUS v2, campos clínicos, reactivos, cursos de inglés, un asistente virtual con voz y un juego en vivo).
 - **Infraestructura y redes:** servidores Linux, virtualización, redes y respaldos. CCNA 1 a 4.
 - **Plataformas:** Moodle, Canvas, Koha, DSpace, WordPress y Odoo.
-- **Datos:** PostgreSQL y MariaDB, una base dedicada por sistema y actualizaciones mayores con informe.
+- **Datos:** PostgreSQL y MariaDB: modelado de datos, actualizaciones mayores y respaldos.
 - **Automatización e IA:** scripts en Node y automatización de tareas para operar; IA aplicada al desarrollo.
 - **Videojuegos:** Godot 4 y GDScript; un mundo abierto mexicano con estética de PlayStation 1.
 - **Video programático:** videos hechos con código, con HyperFrames y FFmpeg.
