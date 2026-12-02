@@ -29,7 +29,7 @@
 | **Data** | PostgreSQL and MariaDB: data modeling, major version upgrades and backups. |
 | **Automation and AI** | Node scripts and task automation for operations; AI applied to development. |
 | **Game development** | Godot 4 and GDScript: an open-world game set in Mexico with a PlayStation 1 look, shaders and level design. |
-| **Programmatic video** | Videos built from code with HyperFrames and FFmpeg: captions, edits and short clips. |
+| **Video** | Short clips, captions and edits with video tools. |
 
 <br>
 
@@ -184,7 +184,7 @@ Almost everything is institutional code in private repositories, so each system 
 - **Datos:** PostgreSQL y MariaDB: modelado de datos, actualizaciones mayores y respaldos.
 - **Automatización e IA:** scripts en Node y automatización de tareas para operar; IA aplicada al desarrollo.
 - **Videojuegos:** Godot 4 y GDScript; un mundo abierto mexicano con estética de PlayStation 1.
-- **Video programático:** videos hechos con código, con HyperFrames y FFmpeg.
+- **Video:** clips cortos, subtítulos y edición con herramientas de video.
 
 **Disponible para freelance y proyectos remotos** → [luisrosasgom@gmail.com](mailto:luisrosasgom@gmail.com) · [Portafolio en español](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/)
 
