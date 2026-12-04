@@ -157,6 +157,8 @@ Almost everything is institutional code in private repositories, so each system 
   </tr>
 </table>
 
+**Open source:** [agent-desktop (Vercel Labs)](https://github.com/vercel-labs/agent-desktop/pull/800) · fix to launch macOS apps by the name shown in the user's language (for example, “Calculadora”), with tests. It reached the project as part of PR #800, which credits me as co-author.
+
 **Also:** Nobel, a social-emotional platform with a Socratic AI companion · university clinic records · English courses · bulk email sender · QR attendance · major database upgrade with a written report · Moodle, Canvas, Koha and DSpace · [this portfolio](https://github.com/ZERLB/portafolio_luis_antonio_rosas_gomez) (open source).
 
 <br>
@@ -185,6 +187,7 @@ Almost everything is institutional code in private repositories, so each system 
 - **Automatización e IA:** scripts en Node y automatización de tareas para operar; IA aplicada al desarrollo.
 - **Videojuegos:** Godot 4 y GDScript; un mundo abierto mexicano con estética de PlayStation 1.
 - **Video:** clips cortos, subtítulos y edición con herramientas de video.
+- **Código abierto:** [agent-desktop (Vercel Labs)](https://github.com/vercel-labs/agent-desktop/pull/800): corrección para abrir apps de macOS por el nombre que se ve en el idioma del usuario (por ejemplo, «Calculadora»), con pruebas. Se integró al proyecto dentro del PR #800, que me acredita como coautor.
 
 **Disponible para freelance y proyectos remotos** → [luisrosasgom@gmail.com](mailto:luisrosasgom@gmail.com) · [Portafolio en español](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/)
 
